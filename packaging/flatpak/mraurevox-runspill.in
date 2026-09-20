@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONPATH="/app/share/runspill:/app/share${PYTHONPATH:+:$PYTHONPATH}"
+cd /app/share/runspill
+exec python3 /app/share/runspill/main.py "$@"

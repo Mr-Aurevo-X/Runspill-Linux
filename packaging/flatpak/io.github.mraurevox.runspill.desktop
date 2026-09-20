@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Runspill
+Comment=Browse Steam and Proton runtime logs
+Exec=mraurevox-runspill
+Icon=io.github.mraurevox.runspill
+Terminal=false
+Type=Application
+Categories=Utility;Game;
+StartupNotify=true
