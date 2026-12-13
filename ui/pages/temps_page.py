@@ -6,7 +6,7 @@ import threading
 from gi.repository import Adw, GLib, Gtk
 
 from core import i18n
-from suite_common.host_probe import ping_host, thermal_summary
+from suite_common.host_probe import NO_SENSOR_MESSAGE, ping_host, thermal_summary
 
 
 class TempsPage(Gtk.Box):
@@ -58,7 +58,8 @@ class TempsPage(Gtk.Box):
         def done(ok: bool, text: str) -> None:
             self._spinner.stop()
             if not ok:
-                text = f"{i18n.t('probe_failed')}\n\n{text}"
+                head = i18n.t("no_sensor") if text == NO_SENSOR_MESSAGE else i18n.t("probe_failed")
+                text = f"{head}\n\n{text}"
             self._viewer.get_buffer().set_text(text)
 
         def thread_main() -> None:

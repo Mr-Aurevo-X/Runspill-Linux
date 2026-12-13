@@ -15,8 +15,8 @@ _STRINGS: dict[str, dict[str, str]] = {
         "en": "If empty: mount SSD, run a Proton game once, or check Steam status below.",
     },
     "temps_intro": {
-        "fr": "Températures CPU/GPU de la machine hôte via /sys/class/thermal (lecture seule).",
-        "en": "Host CPU/GPU temperatures from /sys/class/thermal (read-only).",
+        "fr": "Températures de la machine (CPU, GPU, disques, carte mère), lues dans /sys/class/hwmon et /sys/class/thermal, et via nvidia-smi pour un GPU NVIDIA. Lecture seule.",
+        "en": "Machine temperatures (CPU, GPU, disks, motherboard), read from /sys/class/hwmon and /sys/class/thermal, and through nvidia-smi for an NVIDIA GPU. Read-only.",
     },
     "network_intro": {
         "fr": "Ping ICMP vers un hôte depuis la machine hôte (pas depuis le sandbox Flatpak).",
@@ -27,6 +27,7 @@ _STRINGS: dict[str, dict[str, str]] = {
         "en": "These tabs run host commands via flatpak-spawn. Outside Flatpak dev mode, commands run directly.",
     },
     "probe_failed": {"fr": "Échec de la sonde hôte.", "en": "Host probe failed."},
+    "no_sensor": {"fr": "Aucun capteur de température trouvé.", "en": "No temperature sensor found."},
     "loading": {"fr": "Chargement…", "en": "Loading…"},
     "refresh": {"fr": "Actualiser", "en": "Refresh"},
     "ping": {"fr": "Ping", "en": "Ping"},

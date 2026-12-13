@@ -9,7 +9,7 @@ Read Steam and Proton logs, check temperatures and ping a host.
 ## Features
 
 - Lists Steam and Proton log files and shows the end of each one.
-- Shows host temperatures (thermal zones).
+- Shows temperatures of the CPU, GPU, disks and motherboard (from `/sys/class/hwmon` and `/sys/class/thermal`, plus `nvidia-smi` for NVIDIA GPUs), read-only.
 - Pings a host or IP address you type (and nothing else).
 - French and English interface, light and dark themes.
 

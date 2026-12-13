@@ -23,4 +23,4 @@ These programs are not shipped with the app. They run on your system through
 `flatpak-spawn --host` and keep their own licenses:
 
 - `ping` (iputils) — Network tab, only the host you type;
-- `bash`, `grep`, `head` — Temperatures tab (reads `/sys/class/thermal`);
+- `nvidia-smi` (NVIDIA driver, if installed) — Temperatures tab: GPU temperature, read-only query. CPU, disk and motherboard temperatures are read directly from `/sys/class/hwmon` and `/sys/class/thermal` inside the sandbox;
