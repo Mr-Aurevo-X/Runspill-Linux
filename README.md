@@ -1,5 +1,7 @@
 # Runspill
 
+> **Beta** — this app is still in beta: expect bugs and changes. Please report issues.
+
 Read Steam and Proton logs, check temperatures and ping a host.
 
 [![Latest release](https://img.shields.io/github/v/release/Mr-Aurevo-X/Runspill-Linux?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/Runspill-Linux/releases)
