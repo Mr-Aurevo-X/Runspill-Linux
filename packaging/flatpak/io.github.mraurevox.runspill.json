@@ -31,7 +31,10 @@
         "install -Dm755 suite_common/packaging/mraurevox-host-run.in ${FLATPAK_DEST}/bin/mraurevox-host-run",
         "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill.desktop ${FLATPAK_DEST}/share/applications/io.github.mraurevox.runspill.desktop",
         "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill.metainfo.xml ${FLATPAK_DEST}/share/metainfo/io.github.mraurevox.runspill.metainfo.xml",
-        "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/io.github.mraurevox.runspill.png"
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill.png ${FLATPAK_DEST}/share/icons/hicolor/128x128/apps/io.github.mraurevox.runspill.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill-256.png ${FLATPAK_DEST}/share/icons/hicolor/256x256/apps/io.github.mraurevox.runspill.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill-512.png ${FLATPAK_DEST}/share/icons/hicolor/512x512/apps/io.github.mraurevox.runspill.png",
+        "install -Dm644 packaging/flatpak/io.github.mraurevox.runspill.svg ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/io.github.mraurevox.runspill.svg"
       ],
       "sources": [
         {
