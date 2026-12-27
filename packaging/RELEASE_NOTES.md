@@ -1,4 +1,4 @@
-# Runspill 1.2.0
+# Runspill 1.2.1
 
 First release from the standalone `Runspill-Linux` repository. Flatpak only: download
 `io.github.mraurevox.runspill.flatpak`, check its SHA-256, then
@@ -8,11 +8,8 @@ Same application ID as before (`io.github.mraurevox.runspill`): your settings an
 
 ## Changes
 
-- Temperatures tab: reads `/sys/class/hwmon` (CPU, disks, motherboard), thermal zones as a fallback, and NVIDIA GPUs through `nvidia-smi`; clear message when no sensor exists.
-- New app icon (SVG, with 128/256/512 px PNG).
-- Sidebar: rows are always repainted (avoids drawing trails with GTK 4.24 GPU renderers).
-- README: the app is marked as beta.
-- Ping accepts only a host name or an IP address; large logs open quickly (end of file only).
-- The update check (manual, or at startup if you turn it on; off by default) now looks at the
-  releases of `Mr-Aurevo-X/Runspill-Linux`.
-- GNOME 51 runtime. Licensed GPL-3.0-or-later; privacy, security and terms documents added.
+- Settings: changing page or language no longer overwrites what a page has just saved.
+- The Steam status message follows the interface language.
+- Update check: keeps working after the repository moves from `Mr-Aurevo-X` to `MrAurevo`. Only links to this app's own releases under these two owners are accepted.
+- The title bar shows the app name and its version. The author is displayed as Mr-Aurevo.
+- The update button uses an icon that every theme has.
