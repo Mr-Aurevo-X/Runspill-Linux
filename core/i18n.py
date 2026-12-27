@@ -28,6 +28,10 @@ _STRINGS: dict[str, dict[str, str]] = {
     },
     "probe_failed": {"fr": "Échec de la sonde hôte.", "en": "Host probe failed."},
     "no_sensor": {"fr": "Aucun capteur de température trouvé.", "en": "No temperature sensor found."},
+    "no_sensor_detail": {
+        "fr": "Vérifiés : /sys/class/hwmon (processeur, disques, carte mère, carte graphique AMD/Intel), /sys/class/thermal (zones thermiques) et nvidia-smi (carte graphique NVIDIA).\nSur certaines cartes mères, les capteurs demandent un module du noyau (par exemple nct6683/nct6687 ou it87).",
+        "en": "Checked: /sys/class/hwmon (CPU, disks, motherboard, AMD/Intel GPU), /sys/class/thermal (thermal zones) and nvidia-smi (NVIDIA GPU).\nOn some boards the motherboard sensors need a kernel module (for example nct6683/nct6687 or it87).",
+    },
     "loading": {"fr": "Chargement…", "en": "Loading…"},
     "refresh": {"fr": "Actualiser", "en": "Refresh"},
     "ping": {"fr": "Ping", "en": "Ping"},

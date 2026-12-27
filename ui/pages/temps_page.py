@@ -58,8 +58,10 @@ class TempsPage(Gtk.Box):
         def done(ok: bool, text: str) -> None:
             self._spinner.stop()
             if not ok:
-                head = i18n.t("no_sensor") if text == NO_SENSOR_MESSAGE else i18n.t("probe_failed")
-                text = f"{head}\n\n{text}"
+                if text == NO_SENSOR_MESSAGE:
+                    text = f"{i18n.t('no_sensor')}\n\n{i18n.t('no_sensor_detail')}"
+                else:
+                    text = f"{i18n.t('probe_failed')}\n\n{text}"
             self._viewer.get_buffer().set_text(text)
 
         def thread_main() -> None:
