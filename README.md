@@ -8,6 +8,10 @@ Read Steam and Proton logs, check temperatures and ping a host.
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 ![Platform: Linux (Flatpak)](https://img.shields.io/badge/platform-Linux%20%7C%20Flatpak-informational?style=flat-square)
 
+![Runspill: main window](docs/screenshots/runspill.png)
+
+*Main window. Example screenshot: all the data shown is made up, nothing in it is real.*
+
 ## Features
 
 - Lists Steam and Proton log files and shows the end of each one.
